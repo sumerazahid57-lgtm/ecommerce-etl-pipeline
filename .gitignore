@@ -13,6 +13,7 @@ env/
 !.env.example
 
 # Logs
+logs/
 *.log
 
 # Operating system files

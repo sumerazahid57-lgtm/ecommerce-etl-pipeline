@@ -1,0 +1,11 @@
+customer_id,customer_name,email,city
+1, Ali Khan ,ali@gmail.com,Islamabad
+2,Sara Ahmed,sara@gmail.com,Lahore
+3,Ahmed Raza,ahmed@gmail.com,Karachi
+4,Fatima Noor,fatima@gmail.com,Rawalpindi
+5,Usman Malik,usman@gmail.com,Islamabad
+6,Ayesha Khan,,Lahore
+7,Hassan Ali,hassan@gmail.com,Karachi
+8, Zainab Noor ,zainab@gmail.com, Islamabad
+9,Sara Ahmed,sara@gmail.com,Lahore
+10,Bilal Ahmed,bilal@gmail.com,Peshawar

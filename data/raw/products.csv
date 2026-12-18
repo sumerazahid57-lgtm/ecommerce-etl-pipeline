@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price
+101,Laptop,Electronics,150000
+102,Smartphone,Electronics,85000
+103,Headphones,Accessories,4500
+104,Keyboard,Accessories,3500
+105,Mouse,Accessories,1800
+106,Monitor,Electronics,42000
+107,Office Chair,Furniture,25000
+108,Desk,Furniture,35000
+109,USB Cable,Accessories,800
+110,Printer,Electronics,55000
